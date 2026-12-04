@@ -6,9 +6,15 @@ both vessel walls in every frame, fits two parallel lines to them, and reports t
 distance between them in pixels and centimetres. Outlier filters, review charts and
 per-section fixes help you clean up the trace before exporting it to `.npz` / `.mat`.
 
-Version 0.2.0 replaces the original single-file `bwave.py` command-line script with a
+Version 1.0.0 replaces the original single-file `bwave.py` command-line script with a
 browser-based Streamlit app and a tested Python package. See
 [Changes from the previous version](#changes-from-the-previous-version) for every change.
+
+**Paper:** Pramanik B, Veith D, Fernandez KA, Asp AJ, Solinsky R. *A translational
+open-source flow mediated dilation assessment tool with improved automated edge
+detection.* medRxiv (2025). <https://doi.org/10.1101/2025.03.18.25324231>
+([full text](https://www.medrxiv.org/content/10.1101/2025.03.18.25324231v1)) — see
+[Citation](#citation).
 
 ---
 
@@ -23,6 +29,7 @@ browser-based Streamlit app and a tested Python package. See
 - [Building the executable](#building-the-executable)
 - [Project layout](#project-layout)
 - [Changes from the previous version](#changes-from-the-previous-version)
+- [Citation](#citation)
 
 ---
 
@@ -401,3 +408,24 @@ NaN percentage. Now:
 - **Standalone executable.** `BWave.exe` bundles Python and all dependencies so the app
   runs without installing anything (`bwave_launcher.py`, `bwave.spec`,
   `scripts/build_exe.ps1`).
+
+---
+
+## Citation
+
+If you use BWave in your research, please cite:
+
+> Pramanik B, Veith D, Fernandez KA, Asp AJ, Solinsky R. A translational open-source flow
+> mediated dilation assessment tool with improved automated edge detection. *medRxiv*.
+> 2025. doi:[10.1101/2025.03.18.25324231](https://doi.org/10.1101/2025.03.18.25324231)
+
+```bibtex
+@article{pramanik2025bwave,
+  title   = {A translational open-source flow mediated dilation assessment tool with improved automated edge detection},
+  author  = {Pramanik, B. and Veith, D. and Fernandez, K. A. and Asp, A. J. and Solinsky, R.},
+  journal = {medRxiv},
+  year    = {2025},
+  doi     = {10.1101/2025.03.18.25324231},
+  url     = {https://www.medrxiv.org/content/10.1101/2025.03.18.25324231v1}
+}
+```
