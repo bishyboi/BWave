@@ -1,0 +1,25 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (videos and generated measurements)
+raw_video/
+bloodflow_data/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# PyInstaller build output
+.venv-build/
+build/
+dist/
+

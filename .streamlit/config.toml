@@ -1,0 +1,38 @@
+[server]
+# Ultrasound recordings are often larger than the 200 MB default.
+maxUploadSize = 2048
+
+[browser]
+gatherUsageStats = false
+
+# Dark theme: grayscale ultrasound frames read best on a dark surround, and it is
+# easier on the eyes during long measurement sessions.
+[theme]
+base = "dark"
+primaryColor = "#0f8f82"
+backgroundColor = "#0f141a"
+secondaryBackgroundColor = "#1a222c"
+textColor = "#e6edf3"
+borderColor = "#2b3644"
+linkColor = "#5eead4"
+baseRadius = "medium"
+showWidgetBorder = true
+showSidebarBorder = true
+paddingTop = "1.5rem"
+paddingBottom = "1.5rem"
+metricValueFontSize = "1.75rem"
+metricValueFontWeight = 600
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+# Raw (slate), filtered (pink, matches the vessel selection), rejected (red), then extras.
+chartCategoricalColors = ["#94a3b8", "#f472b6", "#f87171", "#a3e635", "#38bdf8", "#fbbf24"]
+# Named colors match the filter-flag colors in bwave/ui/palette.py.
+redColor = "#f87171"
+orangeColor = "#fb923c"
+violetColor = "#a78bfa"
+blueColor = "#60a5fa"
+grayColor = "#94a3b8"
+
+[theme.sidebar]
+backgroundColor = "#141b23"
+secondaryBackgroundColor = "#1f2935"
+paddingTop = "1rem"

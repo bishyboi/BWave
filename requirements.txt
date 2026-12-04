@@ -1,0 +1,11 @@
+# Runtime dependencies for the BWave Streamlit app.
+# Tested with Python 3.13: streamlit 1.66, numpy 2.5, opencv 4.14, scikit-image 0.26,
+# scipy 1.18, pandas 3.1, plotly 7.1, altair 6.3.
+altair>=5
+numpy>=1.26,<3
+opencv-python-headless>=4.9,<5
+pandas>=2.1
+plotly>=5.20
+scikit-image>=0.22
+scipy>=1.11
+streamlit>=1.57,<2
