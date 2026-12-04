@@ -1,5 +1,15 @@
 # BWave
 
+<p align="center">
+  <a href="https://github.com/bishyboi/BWave/releases/latest/download/BWave.exe">
+    <img src="https://img.shields.io/badge/Download-BWave.exe%20for%20Windows-0f8f82?style=for-the-badge&logo=windows&logoColor=white" alt="Download BWave.exe for Windows">
+  </a>
+  <br>
+  <sub>Windows 10/11 (64-bit) · no installation or Python needed ·
+  <a href="https://github.com/bishyboi/BWave/releases/latest">release notes</a> ·
+  <a href="https://github.com/bishyboi/BWave/releases">all versions</a></sub>
+</p>
+
 BWave measures the **brachial artery diameter** in every frame of an ultrasound video.
 You calibrate the depth scale, frame a straight segment of the artery, and BWave detects
 both vessel walls in every frame, fits two parallel lines to them, and reports the
@@ -35,8 +45,10 @@ detection.* medRxiv (2025). <https://doi.org/10.1101/2025.03.18.25324231>
 
 ## Quick start (Windows executable)
 
-1. Download `BWave.exe`. Python is **not** required: the interpreter and every dependency
-   (Streamlit, NumPy, OpenCV, scikit-image, SciPy, pandas, Plotly, Altair) are bundled.
+1. **[Download BWave.exe](https://github.com/bishyboi/BWave/releases/latest/download/BWave.exe)**
+   (~180 MB, latest version). Python is **not** required: the interpreter and every
+   dependency (Streamlit, NumPy, OpenCV, scikit-image, SciPy, pandas, Plotly, Altair) are
+   bundled. If your browser warns that the file is uncommon, choose **Keep**.
 2. Double-click `BWave.exe`. A console window opens and, after a few seconds, the app opens
    in your default browser (usually at <http://localhost:8501>). If the browser does not
    open, copy the **Local URL** shown in the console.
